@@ -1,6 +1,6 @@
 # Horizontes
 
-Modpack visual para o Technic Launcher — Fabric 1.21.1 com Distant Horizons, Iris e Complementary Unbound (nuvens volumétricas).
+Modpack de aventura e visual para o Technic Launcher — Fabric 1.21.1: Distant Horizons, Iris + Complementary Unbound (nuvens volumétricas), estruturas épicas (When Dungeons Arise, YUNG's, Dungeons & Taverns...), chefes e classes de RPG com magias.
 
 Recomendado: 8–10 GB de RAM nas opções do Technic.
 
@@ -50,5 +50,69 @@ Todos os arquivos vieram do Modrinth, sem alterações. Os direitos são dos aut
 | [Eating Animation](https://modrinth.com/project/eating-animation) | 1.9.72 | MIT |
 | [Euphoria Patches](https://modrinth.com/project/euphoria-patches) | 1.11.2-r5.10-fabric | MPL-2.0 |
 | [Zoomify (Zoom)](https://modrinth.com/project/zoomify) | 2.15.2+1.21.1 | LGPL-3.0-only |
+| [YUNG's API](https://modrinth.com/project/yungs-api) | 1.21.1-Fabric-5.1.9 | LGPL-3.0-only |
+| [YUNG's Better Dungeons](https://modrinth.com/project/yungs-better-dungeons) | 1.21.1-Fabric-5.1.4 | LGPL-3.0-only |
+| [YUNG's Better Mineshafts](https://modrinth.com/project/yungs-better-mineshafts) | 1.21.1-Fabric-5.1.1 | LGPL-3.0-only |
+| [YUNG's Better Strongholds](https://modrinth.com/project/yungs-better-strongholds) | 1.21.1-Fabric-5.1.3 | LGPL-3.0-only |
+| [YUNG's Better Ocean Monuments](https://modrinth.com/project/yungs-better-ocean-monuments) | 1.21.1-Fabric-4.1.2 | LGPL-3.0-only |
+| [YUNG's Better Desert Temples](https://modrinth.com/project/yungs-better-desert-temples) | 1.21.1-Fabric-4.1.5 | LGPL-3.0-only |
+| [YUNG's Better Jungle Temples](https://modrinth.com/project/yungs-better-jungle-temples) | 1.21.1-Fabric-3.1.2 | LGPL-3.0-only |
+| [YUNG's Better Witch Huts](https://modrinth.com/project/yungs-better-witch-huts) | 1.21.1-Fabric-4.1.1 | LGPL-3.0-only |
+| [YUNG's Better Nether Fortresses](https://modrinth.com/project/yungs-better-nether-fortresses) | 1.21.1-Fabric-3.1.5 | LGPL-3.0-only |
+| [YUNG's Better End Island](https://modrinth.com/project/yungs-better-end-island) | 1.21.1-Fabric-3.1.2 | LGPL-3.0-only |
+| [YUNG's Bridges](https://modrinth.com/project/yungs-bridges) | 1.21.1-Fabric-5.1.1 | LGPL-3.0-only |
+| [YUNG's Extras](https://modrinth.com/project/yungs-extras) | 1.21.1-Fabric-5.1.1 | LGPL-3.0-only |
+| [When Dungeons Arise](https://modrinth.com/project/when-dungeons-arise) | 2.1.68 | LicenseRef-All-Rights-Reserved |
+| [Dungeons and Taverns](https://modrinth.com/project/dungeons-and-taverns) | v4.4.4+mod | LicenseRef-All-Rights-Reserved |
+| [ChoiceTheorem's Overhauled Village](https://modrinth.com/project/ct-overhaul-village) | 3.6.4 | CC-BY-NC-ND-4.0 |
+| [MVS - Moog's Voyager Structures](https://modrinth.com/project/moogs-voyager-structures) | 5.1.3 | MIT |
+| [Moog's Structure Lib (moogs_structures)](https://modrinth.com/project/moogs-structure-lib) | 3.4.2-fabric-1.21.1 | LGPL-3.0-only |
+| [Repurposed Structures - Fabric](https://modrinth.com/project/repurposed-structures-fabric) | 7.5.22+1.21.1-fabric | LGPL-3.0-only |
+| [MidnightLib](https://modrinth.com/project/midnightlib) | 1.10.0+1.21.1-fabric | MIT |
+| [Explorify](https://modrinth.com/project/explorify) | v1.6.6 | LicenseRef-All-Rights-Reserved |
+| [Structory](https://modrinth.com/project/structory) | 1.3.17 | LicenseRef-Stardust-Labs-License |
+| [Philips Ruins](https://modrinth.com/project/philips-ruins) | 1.21.1-1.9 | LicenseRef-All-Rights-Reserved |
+| [Incendium Legacy](https://modrinth.com/project/incendium) | 5.4.4 | LicenseRef-Stardust-Labs-License |
+| [Nullscape](https://modrinth.com/project/nullscape) | 1.2.14 | LicenseRef-Stardust-Labs-License |
+| [Eternal Starlight](https://modrinth.com/project/eternal-starlight) | 0.9.1+1.21.1+fabric | MIT |
+| [Bosses of Mass Destruction](https://modrinth.com/project/bosses-of-mass-destruction) | 1.10.2-1.21.1 | LGPL-3.0-only |
+| [Geckolib](https://modrinth.com/project/geckolib) | 4.9.5 | MIT |
+| [Cardinal Components API](https://modrinth.com/project/cardinal-components-api) | 6.1.3 | MIT |
+| [Mutant Monsters](https://modrinth.com/project/mutant-monsters) | v21.1.1-1.21.1-Fabric | AGPL-3.0-only |
+| [Puzzles Lib](https://modrinth.com/project/puzzles-lib) | 21.1.66 | MPL-2.0 |
+| [Forge Config API Port](https://modrinth.com/project/forge-config-api-port) | v21.1.6-1.21.1-Fabric | MPL-2.0 |
+| [Friends&Foes (Fabric/Quilt)](https://modrinth.com/project/friends-and-foes) | fabric-5.0.5+mc1.21.1 | CC-BY-NC-ND-4.0 |
+| [Resourceful Lib](https://modrinth.com/project/resourceful-lib) | 3.0.12 | MIT |
+| [Illager Invasion](https://modrinth.com/project/illager-invasion) | v21.1.6-1.21.1-Fabric | MIT |
+| [The Graveyard (Fabric/Neoforge)](https://modrinth.com/project/the-graveyard-fabric) | 4.0.1+mc1.21.1-fabric | GPL-3.0-only |
+| [VillagersTradingPlus](https://modrinth.com/project/villagerstradingplus) | 1.1.1+mc1.21.1-fabric | GPL-3.0-only |
+| [Naturalist](https://modrinth.com/project/naturalist) | 2.0.7+1.21.1-fabric | LicenseRef-Custom |
+| [Spell Engine](https://modrinth.com/project/spell-engine) | 1.10.9+1.21.1-fabric | GPL-3.0-only |
+| [Trinkets](https://modrinth.com/project/trinkets) | 3.10.0 | MIT |
+| [Spell Power Attributes](https://modrinth.com/project/spell-power) | 1.6.0+1.21.1-fabric | LGPL-3.0-only |
+| [playerAnimator](https://modrinth.com/project/playeranimator) | 2.0.4+1.21.1-fabric | MIT |
+| [Wizards (RPG Series)](https://modrinth.com/project/wizards) | 3.1.3+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [Armor Model API](https://modrinth.com/project/armor-model-api) | 1.1.0+1.21.1-fabric | MIT |
+| [Structure Pool API](https://modrinth.com/project/structure-pool-api) | 1.2.1+1.21.1-fabric | MIT |
+| [Runes](https://modrinth.com/project/runes) | 1.3.2+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [Bundle API](https://modrinth.com/project/bundle-api) | 1.1.0-fabric | MIT |
+| [Paladins & Priests (RPG Series)](https://modrinth.com/project/paladins-and-priests) | 3.1.3+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [Rogues & Warriors (RPG Series)](https://modrinth.com/project/rogues-and-warriors) | 3.1.3+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [Archers (RPG Series)](https://modrinth.com/project/archers) | 3.1.3+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [Ranged Weapon API](https://modrinth.com/project/ranged-weapon-api) | 3.0.0+1.21.1-fabric | MIT |
+| [Jewelry (RPG Series)](https://modrinth.com/project/jewelry) | 2.5.1+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [Better Combat](https://modrinth.com/project/better-combat) | 2.4.0+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [Combat Roll](https://modrinth.com/project/combat-roll) | 2.0.6+1.21.1-fabric | GPL-3.0-only |
+| [Simply Swords](https://modrinth.com/project/simply-swords) | 1.70.2-1.21.1 | LicenseRef-Custom |
+| [Architectury API](https://modrinth.com/project/architectury-api) | 13.0.12+fabric | LGPL-3.0-only |
+| [Simply Tooltips](https://modrinth.com/project/simply-tooltips) | 0.1.5 | LicenseRef-Timefall-Development-License-1.2 |
+| [Artifacts](https://modrinth.com/project/artifacts) | 13.2.4 | MIT |
+| [Immersive Armors](https://modrinth.com/project/immersive-armors) | 1.7.7+1.21.1 | GPL-3.0-only |
+| [Waystones](https://modrinth.com/project/waystones) | 21.1.47+fabric-1.21.1 | LicenseRef-All-Rights-Reserved |
+| [Balm](https://modrinth.com/project/balm) | 21.0.67+fabric-1.21.1 | LicenseRef-All-Rights-Reserved |
+| [Xaero's Minimap](https://modrinth.com/project/xaeros-minimap) | fabric-1.21.1-26.6.0 | LicenseRef-All-Rights-Reserved |
+| [Xaero's World Map](https://modrinth.com/project/xaeros-world-map) | fabric-1.21.1-1.47.0 | LicenseRef-All-Rights-Reserved |
+| [Traveler's Backpack](https://modrinth.com/project/travelersbackpack) | 1.21.1-10.1.40 | LGPL-3.0-only |
+| [Lootr](https://modrinth.com/project/lootr) | 1.21.1-1.11.38.127 | LicenseRef-All-Rights-Reserved |
 | [Complementary Shaders - Unbound](https://modrinth.com/project/complementary-unbound) | r5.10 | LicenseRef-Custom |
 | [Fresh Animations](https://modrinth.com/project/fresh-animations) | 1.11.2 | LicenseRef-See-Terms-of-Use-in-Description |
