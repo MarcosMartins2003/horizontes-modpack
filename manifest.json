@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "fabric-api",
+    "title": "Fabric API",
+    "license": "Apache-2.0",
+    "version": "0.116.18+1.21.1",
+    "file": "mods/fabric-api-0.116.18+1.21.1.jar",
+    "url": "https://modrinth.com/project/fabric-api"
+  },
+  {
+    "slug": "sodium",
+    "title": "Sodium",
+    "license": "LicenseRef-Polyform-Shield-1.0.0",
+    "version": "mc1.21.1-0.8.13-fabric",
+    "file": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+    "url": "https://modrinth.com/project/sodium"
+  },
+  {
+    "slug": "iris",
+    "title": "Iris Shaders",
+    "license": "LGPL-3.0-only",
+    "version": "1.8.14-beta.1+1.21.1-fabric",
+    "file": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+    "url": "https://modrinth.com/project/iris"
+  },
+  {
+    "slug": "distanthorizons",
+    "title": "Distant Horizons",
+    "license": "LGPL-3.0-only",
+    "version": "3.3.3-1.21.1",
+    "file": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+    "url": "https://modrinth.com/project/distanthorizons"
+  },
+  {
+    "slug": "lithium",
+    "title": "Lithium",
+    "license": "LGPL-3.0-only",
+    "version": "mc1.21.1-0.15.4-fabric",
+    "file": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+    "url": "https://modrinth.com/project/lithium"
+  },
+  {
+    "slug": "ferrite-core",
+    "title": "FerriteCore",
+    "license": "MIT",
+    "version": "7.0.3-fabric",
+    "file": "mods/ferritecore-7.0.3-fabric.jar",
+    "url": "https://modrinth.com/project/ferrite-core"
+  },
+  {
+    "slug": "modernfix",
+    "title": "ModernFix",
+    "license": "LGPL-3.0-only",
+    "version": "5.25.1+mc1.21.1",
+    "file": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+    "url": "https://modrinth.com/project/modernfix"
+  },
+  {
+    "slug": "immediatelyfast",
+    "title": "ImmediatelyFast",
+    "license": "LGPL-3.0-or-later",
+    "version": "1.6.15+1.21.1-fabric",
+    "file": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+    "url": "https://modrinth.com/project/immediatelyfast"
+  },
+  {
+    "slug": "entityculling",
+    "title": "Entity Culling",
+    "license": "LicenseRef-tr7zw-Protective-License",
+    "version": "1.12.2",
+    "file": "mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
+    "url": "https://modrinth.com/project/entityculling"
+  },
+  {
+    "slug": "sodium-extra",
+    "title": "Sodium Extra",
+    "license": "LGPL-3.0-only",
+    "version": "mc1.21.1-0.9.5+fabric",
+    "file": "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar",
+    "url": "https://modrinth.com/project/sodium-extra"
+  },
+  {
+    "slug": "reeses-sodium-options",
+    "title": "Reese's Sodium Options",
+    "license": "MIT",
+    "version": "mc1.21.1-2.2.6+fabric",
+    "file": "mods/reeses-sodium-options-fabric-2.2.6+mc1.21.1.jar",
+    "url": "https://modrinth.com/project/reeses-sodium-options"
+  },
+  {
+    "slug": "continuity",
+    "title": "Continuity",
+    "license": "LGPL-3.0-only",
+    "version": "3.0.0+1.21",
+    "file": "mods/continuity-3.0.0+1.21.jar",
+    "url": "https://modrinth.com/project/continuity"
+  },
+  {
+    "slug": "entitytexturefeatures",
+    "title": "[ETF] Entity Texture Features",
+    "license": "LGPL-3.0-only",
+    "version": "7.2.7-fabric-1.21",
+    "file": "mods/entity_texture_features-7.2.7-1.21-fabric.jar",
+    "url": "https://modrinth.com/project/entitytexturefeatures"
+  },
+  {
+    "slug": "entity-model-features",
+    "title": "[EMF] Entity Model Features",
+    "license": "LGPL-3.0-only",
+    "version": "3.3.12-fabric-1.21",
+    "file": "mods/entity_model_features-3.3.12-1.21-fabric.jar",
+    "url": "https://modrinth.com/project/entity-model-features"
+  },
+  {
+    "slug": "lambdynamiclights",
+    "title": "LambDynamicLights - Dynamic Lights",
+    "license": "LicenseRef-Lambda-License",
+    "version": "4.8.11+1.21.1",
+    "file": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
+    "url": "https://modrinth.com/project/lambdynamiclights"
+  },
+  {
+    "slug": "sound-physics-remastered",
+    "title": "Sound Physics Remastered",
+    "license": "GPL-3.0-only",
+    "version": "fabric-1.21.1-1.5.2",
+    "file": "mods/sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
+    "url": "https://modrinth.com/project/sound-physics-remastered"
+  },
+  {
+    "slug": "ambientsounds",
+    "title": "AmbientSounds",
+    "license": "LGPL-3.0-only",
+    "version": "6.3.11",
+    "file": "mods/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar",
+    "url": "https://modrinth.com/project/ambientsounds"
+  },
+  {
+    "slug": "creativecore",
+    "title": "CreativeCore",
+    "license": "LGPL-3.0-only",
+    "version": "2.13.54",
+    "file": "mods/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+    "url": "https://modrinth.com/project/creativecore"
+  },
+  {
+    "slug": "presence-footsteps",
+    "title": "Presence Footsteps",
+    "license": "LicenseRef-Polyform-Shield-1.0",
+    "version": "1.11.2+1.21",
+    "file": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+    "url": "https://modrinth.com/project/presence-footsteps"
+  },
+  {
+    "slug": "dynamic-fps",
+    "title": "Dynamic FPS",
+    "license": "MIT",
+    "version": "3.11.4",
+    "file": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+    "url": "https://modrinth.com/project/dynamic-fps"
+  },
+  {
+    "slug": "modmenu",
+    "title": "Mod Menu",
+    "license": "MIT",
+    "version": "11.0.5",
+    "file": "mods/modmenu-11.0.5.jar",
+    "url": "https://modrinth.com/project/modmenu"
+  },
+  {
+    "slug": "placeholder-api",
+    "title": "Text Placeholder API",
+    "license": "LGPL-3.0-only",
+    "version": "2.4.2+1.21",
+    "file": "mods/placeholder-api-2.4.2+1.21.jar",
+    "url": "https://modrinth.com/project/placeholder-api"
+  },
+  {
+    "slug": "cloth-config",
+    "title": "Cloth Config API",
+    "license": "LGPL-3.0-only",
+    "version": "15.0.140+fabric",
+    "file": "mods/cloth-config-15.0.140-fabric.jar",
+    "url": "https://modrinth.com/project/cloth-config"
+  },
+  {
+    "slug": "3dskinlayers",
+    "title": "3D Skin Layers",
+    "license": "LicenseRef-tr7zw-Protective-License",
+    "version": "1.11.4",
+    "file": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+    "url": "https://modrinth.com/project/3dskinlayers"
+  },
+  {
+    "slug": "not-enough-animations",
+    "title": "Not Enough Animations",
+    "license": "LicenseRef-tr7zw-Protective-License",
+    "version": "1.12.7",
+    "file": "mods/notenoughanimations-fabric-1.12.7-mc1.21.1.jar",
+    "url": "https://modrinth.com/project/not-enough-animations"
+  },
+  {
+    "slug": "wavey-capes",
+    "title": "Wavey Capes",
+    "license": "LicenseRef-tr7zw-Protective-License",
+    "version": "1.11.3",
+    "file": "mods/waveycapes-fabric-1.11.3-mc1.21.1.jar",
+    "url": "https://modrinth.com/project/wavey-capes"
+  },
+  {
+    "slug": "particle-rain",
+    "title": "Particle Rain",
+    "license": "MIT",
+    "version": "v4.0.4+1.21.1-fabric",
+    "file": "mods/particlerain-4.0.4+1.21.1-fabric.jar",
+    "url": "https://modrinth.com/project/particle-rain"
+  },
+  {
+    "slug": "visuality",
+    "title": "Visuality",
+    "license": "MIT",
+    "version": "0.7.7+1.21",
+    "file": "mods/visuality-0.7.7+1.21.jar",
+    "url": "https://modrinth.com/project/visuality"
+  },
+  {
+    "slug": "terralith",
+    "title": "Terralith",
+    "license": "LicenseRef-Stardust-Labs-License",
+    "version": "2.6.2",
+    "file": "mods/Terralith_1.21.x_v2.6.2.jar",
+    "url": "https://modrinth.com/project/terralith"
+  },
+  {
+    "slug": "lithostitched",
+    "title": "Lithostitched",
+    "license": "MIT",
+    "version": "1.8.1-fabric-21.1",
+    "file": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+    "url": "https://modrinth.com/project/lithostitched"
+  },
+  {
+    "slug": "tectonic",
+    "title": "Tectonic",
+    "license": "MIT",
+    "version": "3.0.28-fabric-21.1",
+    "file": "mods/tectonic-3.0.28-fabric-21.1.jar",
+    "url": "https://modrinth.com/project/tectonic"
+  },
+  {
+    "slug": "krypton",
+    "title": "Krypton",
+    "license": "LGPL-3.0-only",
+    "version": "0.2.8",
+    "file": "mods/krypton-0.2.8.jar",
+    "url": "https://modrinth.com/project/krypton"
+  },
+  {
+    "slug": "yacl",
+    "title": "YetAnotherConfigLib (YACL)",
+    "license": "LGPL-3.0-or-later",
+    "version": "3.8.2+1.21.1-fabric",
+    "file": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+    "url": "https://modrinth.com/project/yacl"
+  },
+  {
+    "slug": "debugify",
+    "title": "Debugify",
+    "license": "LGPL-3.0-only",
+    "version": "1.21.1+1.1",
+    "file": "mods/Debugify-1.21.1+1.1.jar",
+    "url": "https://modrinth.com/project/debugify"
+  },
+  {
+    "slug": "particle-core",
+    "title": "Particle Core",
+    "license": "MIT",
+    "version": "0.3.3+1.21",
+    "file": "mods/particle_core-0.3.3+1.21.jar",
+    "url": "https://modrinth.com/project/particle-core"
+  },
+  {
+    "slug": "fzzy-config",
+    "title": "Fzzy Config",
+    "license": "LicenseRef-TDL-M",
+    "version": "0.7.7+1.21",
+    "file": "mods/fzzy_config-0.7.7+1.21.jar",
+    "url": "https://modrinth.com/project/fzzy-config"
+  },
+  {
+    "slug": "fabric-language-kotlin",
+    "title": "Fabric Language Kotlin",
+    "license": "Apache-2.0",
+    "version": "1.14.2+kotlin.2.4.21",
+    "file": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+    "url": "https://modrinth.com/project/fabric-language-kotlin"
+  },
+  {
+    "slug": "eating-animation",
+    "title": "Eating Animation",
+    "license": "MIT",
+    "version": "1.9.72",
+    "file": "mods/eating-animation-1.21+1.9.72.jar",
+    "url": "https://modrinth.com/project/eating-animation"
+  },
+  {
+    "slug": "euphoria-patches",
+    "title": "Euphoria Patches",
+    "license": "MPL-2.0",
+    "version": "1.11.2-r5.10-fabric",
+    "file": "mods/EuphoriaPatcher-1.11.2-r5.10-fabric.jar",
+    "url": "https://modrinth.com/project/euphoria-patches"
+  },
+  {
+    "slug": "zoomify",
+    "title": "Zoomify (Zoom)",
+    "license": "LGPL-3.0-only",
+    "version": "2.15.2+1.21.1",
+    "file": "mods/zoomify-2.15.2+1.21.1.jar",
+    "url": "https://modrinth.com/project/zoomify"
+  },
+  {
+    "slug": "complementary-unbound",
+    "title": "Complementary Shaders - Unbound",
+    "license": "LicenseRef-Custom",
+    "version": "r5.10",
+    "file": "shaderpacks/ComplementaryUnbound_r5.10.zip",
+    "url": "https://modrinth.com/project/complementary-unbound"
+  },
+  {
+    "slug": "fresh-animations",
+    "title": "Fresh Animations",
+    "license": "LicenseRef-See-Terms-of-Use-in-Description",
+    "version": "1.11.2",
+    "file": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
+    "url": "https://modrinth.com/project/fresh-animations"
+  }
+]

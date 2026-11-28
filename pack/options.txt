@@ -1,0 +1,12 @@
+version:3955
+lang:pt_br
+renderDistance:16
+simulationDistance:12
+graphicsMode:1
+maxFps:260
+enableVsync:false
+biomeBlendRadius:5
+mipmapLevels:4
+entityShadows:true
+fov:0.25
+resourcePacks:["vanilla","fabric","file/FreshAnimations_v1.11.2_1.20+.zip"]

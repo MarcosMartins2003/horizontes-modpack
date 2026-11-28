@@ -1,0 +1,12 @@
+[client]
+	qualityPresetSetting = "HIGH"
+	threadPresetSetting = "AGGRESSIVE"
+
+	[client.advanced]
+		[client.advanced.graphics]
+			[client.advanced.graphics.quality]
+				lodChunkRenderDistanceRadius = 256
+
+[common]
+	[common.worldGenerator]
+		enableDistantGeneration = true
