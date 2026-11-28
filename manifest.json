@@ -1284,30 +1284,6 @@
     "noZip": false
   },
   {
-    "slug": "spellblades-and-such",
-    "title": "Spellblades and Such",
-    "license": "MIT",
-    "version": "2.1.0+1.21.1",
-    "dir": "mods",
-    "file": "spellbladenext-2.1.0+1.21.1.jar",
-    "download": "https://cdn.modrinth.com/data/VJkx9nDN/versions/EgCqzEIn/spellbladenext-2.1.0%2B1.21.1.jar",
-    "sha512": "c701bba914129447b02908a419532689f07d7b3b42ff4dee28a6606538805fc5841ec87d7c57cf2bfa4e69b2f1d4f78dc30650faac27d8b21b6fb6d50f4c8f92",
-    "page": "https://modrinth.com/project/spellblades-and-such",
-    "noZip": false
-  },
-  {
-    "slug": "extra-rpg-attributes",
-    "title": "Extra RPG Attributes",
-    "license": "MIT",
-    "version": "1.3.2+1.21.1",
-    "dir": "mods",
-    "file": "extraspellattributes-1.3.2+1.21.1.jar",
-    "download": "https://cdn.modrinth.com/data/oskghcoj/versions/ETcT0mD1/extraspellattributes-1.3.2%2B1.21.1.jar",
-    "sha512": "30f0e75fc977de0911e6547a228b638e75521bbf0ad810adb79a0a6a3a96246dd239baf18775f0a822ea43857f5fe5ba88467c73b6fc06d972bae3a744a4198e",
-    "page": "https://modrinth.com/project/extra-rpg-attributes",
-    "noZip": false
-  },
-  {
     "slug": "mythic-charms",
     "title": "Mythic Charms",
     "license": "GPL-3.0-only",
@@ -1569,18 +1545,6 @@
     "download": "https://cdn.modrinth.com/data/kepjj2sy/versions/I6FBjhmy/ShoulderSurfing-Fabric-1.21.1-5.3.1.jar",
     "sha512": "b2a4d3728d9cc439a2a7fc28e98a82d66a5ec7d7917396d5508431d88e7a8546186ff55bca5705ff5326bb118f548cb9828299355adea3ad8f0aaba72694c826",
     "page": "https://modrinth.com/project/shoulder-surfing-reloaded",
-    "noZip": false
-  },
-  {
-    "slug": "particular",
-    "title": "Particular ✨",
-    "license": "LGPL-3.0-only",
-    "version": "1.1.2+1.21",
-    "dir": "mods",
-    "file": "particular-1.1.2+1.21.jar",
-    "download": "https://cdn.modrinth.com/data/B1CcCd9h/versions/3dq7wTCR/particular-1.1.2%2B1.21.jar",
-    "sha512": "fc1c85f5bfd1913b9c6a43b5630a369ffed0bfac143680d28597d3561d14f9c45465d2a74b464e5a52696547b9954db30680a1839c491d0ff81c238091a88ad6",
-    "page": "https://modrinth.com/project/particular",
     "noZip": false
   },
   {

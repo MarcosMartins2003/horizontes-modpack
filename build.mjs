@@ -17,13 +17,13 @@ const mods = [
   // animais (Alex's Mobs não existe para Fabric 1.21.1; estes cobrem a variedade)
   'critters-and-companions','ecologics','wilder-wild','mobs-of-mythology',
   // RPG e magia
-  'spell-engine','wizards','paladins-and-priests','rogues-and-warriors','archers','jewelry','better-combat','combat-roll','simply-swords','artifacts','immersive-armors','spellblades-and-such','mythic-charms','trickster','mythic-upgrades',
+  'spell-engine','wizards','paladins-and-priests','rogues-and-warriors','archers','jewelry','better-combat','combat-roll','simply-swords','artifacts','immersive-armors','mythic-charms','trickster','mythic-upgrades',
   // mundo
   'paradise-lost','enhanced-celestials',
   // exploração
   'waystones','xaeros-minimap','xaeros-world-map','travelersbackpack','lootr',
   // imersão
-  'first-person-model','cameraoverhaul','shoulder-surfing-reloaded','particular','subtle-effects','wakes','physicsmod','itemphysic-lite','lambdabettergrass','animatica','better-animations-collection','smooth-swapping','visual-workbench','animated-doors','leaves-be-gone','immersive-hotbar','blur-plus','detail-armor-bar','status-effect-bars','item-borders','exposure',
+  'first-person-model','cameraoverhaul','shoulder-surfing-reloaded','subtle-effects','wakes','physicsmod','itemphysic-lite','lambdabettergrass','animatica','better-animations-collection','smooth-swapping','visual-workbench','animated-doors','leaves-be-gone','immersive-hotbar','blur-plus','detail-armor-bar','status-effect-bars','item-borders','exposure',
 ];
 const groups = [
   ['mods', ['fabric'], mods],

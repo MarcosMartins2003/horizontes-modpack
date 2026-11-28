@@ -90,8 +90,6 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [Combat Roll](https://modrinth.com/project/combat-roll) | 2.0.6+1.21.1-fabric | GPL-3.0-only |
 | [Artifacts](https://modrinth.com/project/artifacts) | 13.2.4 | MIT |
 | [Immersive Armors](https://modrinth.com/project/immersive-armors) | 1.7.7+1.21.1 | GPL-3.0-only |
-| [Spellblades and Such](https://modrinth.com/project/spellblades-and-such) | 2.1.0+1.21.1 | MIT |
-| [Extra RPG Attributes](https://modrinth.com/project/extra-rpg-attributes) | 1.3.2+1.21.1 | MIT |
 | [Mythic Charms](https://modrinth.com/project/mythic-charms) | 2.2.1 | GPL-3.0-only |
 | [Default Components](https://modrinth.com/project/default-components) | 1.0.1+1.21 | GPL-3.0-only |
 | [Accessories](https://modrinth.com/project/accessories) | 1.1.0-beta.54+1.21.1 | MIT |
@@ -109,7 +107,6 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [First-person Model](https://modrinth.com/project/first-person-model) | 2.7.3 | MIT |
 | [Camera Overhaul](https://modrinth.com/project/cameraoverhaul) | 2.1.2-fabric+mc.1.21-1.21.2 | GPL-3.0-or-later |
 | [Shoulder Surfing Reloaded](https://modrinth.com/project/shoulder-surfing-reloaded) | 1.21.1-5.3.1+fabric | MIT |
-| [Particular ✨](https://modrinth.com/project/particular) | 1.1.2+1.21 | LGPL-3.0-only |
 | [Wakes](https://modrinth.com/project/wakes) | 0.4.1+1.21.1 | GPL-3.0-only |
 | [ItemPhysic Lite](https://modrinth.com/project/itemphysic-lite) | 1.6.13 | LGPL-2.1-only |
 | [Animatica](https://modrinth.com/project/animatica) | 0.6.1+1.21 | LGPL-3.0-only |
