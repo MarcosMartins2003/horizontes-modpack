@@ -83,10 +83,15 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [Trinkets](https://modrinth.com/project/trinkets) | 3.10.0 | MIT |
 | [Spell Power Attributes](https://modrinth.com/project/spell-power) | 1.6.0+1.21.1-fabric | LGPL-3.0-only |
 | [playerAnimator](https://modrinth.com/project/playeranimator) | 2.0.4+1.21.1-fabric | MIT |
+| [Ranged Weapon API](https://modrinth.com/project/ranged-weapon-api) | 3.0.0+1.21.1-fabric | MIT |
+| [Critical Strike](https://modrinth.com/project/critical-strike) | 1.0.4+1.21.1-fabric | GPL-3.0-only |
+| [Default Skill Trees](https://modrinth.com/project/default-skill-trees) | 1.1 | CC0-1.0 |
+| [Pufferfish's Attributes](https://modrinth.com/project/attributes) | 0.8.4 | LGPL-3.0-only |
+| [More RPG Library](https://modrinth.com/project/more-rpg-library) | 2.8.4+1.21.1-fabric | MIT |
 | [Armor Model API](https://modrinth.com/project/armor-model-api) | 1.1.0+1.21.1-fabric | MIT |
 | [Structure Pool API](https://modrinth.com/project/structure-pool-api) | 1.2.1+1.21.1-fabric | MIT |
+| [Reforged (formerly Tiered)](https://modrinth.com/project/tiered) | 1.21.1-1.1.0-Fabric | MIT |
 | [Bundle API](https://modrinth.com/project/bundle-api) | 1.1.0-fabric | MIT |
-| [Ranged Weapon API](https://modrinth.com/project/ranged-weapon-api) | 3.0.0+1.21.1-fabric | MIT |
 | [Combat Roll](https://modrinth.com/project/combat-roll) | 2.0.6+1.21.1-fabric | GPL-3.0-only |
 | [Artifacts](https://modrinth.com/project/artifacts) | 13.2.4 | MIT |
 | [Immersive Armors](https://modrinth.com/project/immersive-armors) | 1.7.7+1.21.1 | GPL-3.0-only |
@@ -95,14 +100,25 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [Accessories](https://modrinth.com/project/accessories) | 1.1.0-beta.54+1.21.1 | MIT |
 | [oωo (owo-lib)](https://modrinth.com/project/owo-lib) | 0.13.0-alpha.15.1+1.21 | MIT |
 | [Trickster](https://modrinth.com/project/trickster) | 2.0.0-beta.59 | MIT |
-| [Feyflower](https://modrinth.com/project/feyflower) | 1.0.0-alpha.18 | MIT |
 | [CICADA](https://modrinth.com/project/cicada) | 0.14.3+1.21-1.21.1 | MIT |
+| [Feyflower](https://modrinth.com/project/feyflower) | 1.0.0-alpha.18 | MIT |
 | [Mythic Upgrades](https://modrinth.com/project/mythic-upgrades) | 5.1.1 | MIT |
 | [TerraBlender](https://modrinth.com/project/terrablender) | 4.1.0.8 | LGPL-3.0-only |
+| [Origins](https://modrinth.com/project/origins) | 1.13.0-pre.4+mc.1.21.1 | MIT |
+| [Additional Entity Attributes](https://modrinth.com/project/additionalentityattributes) | 2.0.2+1.21.1 | MIT |
+| [Marium's Soulslike Weaponry](https://modrinth.com/project/mariums-soulslike-weaponry) | 1.4.8-1.21.1-fabric | CC0-1.0 |
+| [AttributeFix](https://modrinth.com/project/attributefix) | 21.1.3 | LGPL-2.1-only |
+| [Bookshelf](https://modrinth.com/project/bookshelf-lib) | 21.1.81 | LGPL-2.1-only |
+| [Prickle](https://modrinth.com/project/prickle) | 21.1.11 | LGPL-2.1-only |
+| [MedievalWeapons](https://modrinth.com/project/medievalweapons) | 1.7.1+1.21.1 | MIT |
+| [DragonLoot](https://modrinth.com/project/dragonloot) | 1.1.10+1.21.1 | GPL-3.0-only |
 | [Paradise Lost](https://modrinth.com/project/paradise-lost) | 2.5.0-beta-fabric+1.21.1 | MIT |
 | [Enhanced Celestials](https://modrinth.com/project/enhanced-celestials) | 6.0.2.6-fabric | LGPL-3.0-only |
 | [CorgiLib](https://modrinth.com/project/corgilib) | 1.21.1-5.0.0.10-Fabric | LGPL-3.0-only |
 | [Data Anchor](https://modrinth.com/project/data-anchor) | 2.0.0.18-fabric | MPL-2.0 |
+| [EMI](https://modrinth.com/project/emi) | 1.1.24+1.21.1+fabric | MIT |
+| [EMI Loot](https://modrinth.com/project/emi-loot) | 0.7.10+1.21+fabric | MIT |
+| [EMIffect](https://modrinth.com/project/emiffect) | 2.1.6+mc1.21.1 | MIT |
 | [Traveler's Backpack](https://modrinth.com/project/travelersbackpack) | 1.21.1-10.1.40 | LGPL-3.0-only |
 | [First-person Model](https://modrinth.com/project/first-person-model) | 2.7.3 | MIT |
 | [Camera Overhaul](https://modrinth.com/project/cameraoverhaul) | 2.1.2-fabric+mc.1.21-1.21.2 | GPL-3.0-or-later |
@@ -156,6 +172,10 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [Ecologics](https://modrinth.com/project/ecologics) | 2.3.12-Fabric | LicenseRef-Multiple |
 | [Wilder Wild](https://modrinth.com/project/wilder-wild) | 4.2.1-mc1.21.1 | LicenseRef-FrozenBlock-Modding-Oasis-License |
 | [Mobs of Mythology](https://modrinth.com/project/mobs-of-mythology) | 3.1.0 | LicenseRef-All-Rights-Reserved |
+| [Pufferfish's Skills](https://modrinth.com/project/skills) | 0.19.2 | LicenseRef-Custom |
+| [Skill Tree (RPG Series)](https://modrinth.com/project/skill-tree) | 1.6.1+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [Bard (RPG Series Plus)](https://modrinth.com/project/bard-more-rpg-classes) | 1.2.2-1.21.1-fabric | LicenseRef-All-Rights-Reserved |
+| [UnionLib](https://modrinth.com/project/unionlib) | 1.21.1-13.3-Fabric | LicenseRef-All-Rights-Reserved |
 | [Wizards (RPG Series)](https://modrinth.com/project/wizards) | 3.1.3+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
 | [Runes](https://modrinth.com/project/runes) | 1.3.2+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
 | [Paladins & Priests (RPG Series)](https://modrinth.com/project/paladins-and-priests) | 3.1.3+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
@@ -165,6 +185,11 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [Better Combat](https://modrinth.com/project/better-combat) | 2.4.0+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
 | [Simply Swords](https://modrinth.com/project/simply-swords) | 1.70.2-1.21.1 | LicenseRef-Custom |
 | [Simply Tooltips](https://modrinth.com/project/simply-tooltips) | 0.1.5 | LicenseRef-Timefall-Development-License-1.2 |
+| [Fantasy Races](https://modrinth.com/project/fantasy-races) | 2-21.1+mod | CC-BY-NC-SA-4.0 |
+| [Extra Origins](https://modrinth.com/project/extra-origins) | 1.21.1-r3 | LicenseRef-All-Rights-Reserved |
+| [Epic Knights: Shields Armor and Weapons](https://modrinth.com/project/epic-knights-shields-armor-and-weapons) | 10.16 | LicenseRef-All-Rights-Reserved |
+| [Fantasy Weapons (Medieval Series)](https://modrinth.com/project/fantasy_weapons) | 1.0-1.21.1 | LicenseRef-All-Rights-Reserved |
+| [Jade 🔍](https://modrinth.com/project/jade) | 15.10.6+fabric | CC-BY-NC-SA-4.0 |
 | [Waystones](https://modrinth.com/project/waystones) | 21.1.47+fabric-1.21.1 | LicenseRef-All-Rights-Reserved |
 | [Balm](https://modrinth.com/project/balm) | 21.0.67+fabric-1.21.1 | LicenseRef-All-Rights-Reserved |
 | [Xaero's Minimap](https://modrinth.com/project/xaeros-minimap) | fabric-1.21.1-26.6.0 | LicenseRef-All-Rights-Reserved |

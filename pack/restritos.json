@@ -176,6 +176,34 @@
   },
   {
     "dir": "mods",
+    "file": "puffish_skills-0.19.2-1.21-fabric.jar",
+    "download": "https://cdn.modrinth.com/data/hqQqvaa4/versions/ppOVyisF/puffish_skills-0.19.2-1.21-fabric.jar",
+    "sha512": "002ffac59b74b7d38f22e016b7c467903be46d651c8867271a1cea5ca2a03252be448d88d94333b2a775acea983ca3cf21326b7c880523cc8ae9e16c05b575d2",
+    "title": "Pufferfish's Skills"
+  },
+  {
+    "dir": "mods",
+    "file": "skill_tree-fabric-1.6.1+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/PjDhruSC/versions/DW1WcXvI/skill_tree-fabric-1.6.1%2B1.21.1.jar",
+    "sha512": "f4ecd412d833d1dae89807a22c08be34e719a55a369eb4050a28c13d9d8ae8b8d9251183bf6655f920013f06e8a3f51672363b3c3459a19d9e8b98b3545bfa7a",
+    "title": "Skill Tree (RPG Series)"
+  },
+  {
+    "dir": "mods",
+    "file": "bards_rpg-fabric-1.2.2-1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/kL7Bjgmw/versions/hE0L37u3/bards_rpg-fabric-1.2.2-1.21.1.jar",
+    "sha512": "7e0941737f100f16244b824342c501120a9bd8175e0eb88ee29c23dc27a4a8e4489384062eae6006765d4c11b2962b1e3586d0b58058d4518a2a13942c1f3d26",
+    "title": "Bard (RPG Series Plus)"
+  },
+  {
+    "dir": "mods",
+    "file": "UnionLib-1.21.1-13.3-Fabric.jar",
+    "download": "https://cdn.modrinth.com/data/EkkPwdCY/versions/FFmwNLge/UnionLib-1.21.1-13.3-Fabric.jar",
+    "sha512": "52b2dbd0089e6c0a883bd2bc8a1ba3a34dd5b4d53aa35421cb3fe459ef37760b2028594368d36dd2cdf45f2de19b9d8c6ad7a16c75a448cb6b077f74c053d98e",
+    "title": "UnionLib"
+  },
+  {
+    "dir": "mods",
     "file": "wizards-fabric-3.1.3+1.21.1.jar",
     "download": "https://cdn.modrinth.com/data/NkGaQMDA/versions/YXyLQF2i/wizards-fabric-3.1.3%2B1.21.1.jar",
     "sha512": "ce62927683444e85303298177be0e2d50cb8a73805658fa668de13bac858af77d4ed4171ea8f458c1b5e9605f6818e2099a846aaa63dcee7516d12a48f8cc7d1",
@@ -236,6 +264,41 @@
     "download": "https://cdn.modrinth.com/data/6avVoBVB/versions/JNwqmYnu/SimplyTooltips-fabric-0.1.5.jar",
     "sha512": "7784a2a39f0dd23c7a50761ae924bd64c4aedeed714af938f6beea46ada54966d89fb382b8ba379bb0e8672ec288b1e05bfc4c097f93cf34d6d6d05e8b877234",
     "title": "Simply Tooltips"
+  },
+  {
+    "dir": "mods",
+    "file": "fantasy-races-2-21.1.jar",
+    "download": "https://cdn.modrinth.com/data/Isavivhf/versions/gvpbbC6W/fantasy-races-2-21.1.jar",
+    "sha512": "75ab1170f1ca8e2da2456f27bfc539188aab76ba7dc8b43dd9a854c7ae228495cf12437c8f850c07863356dbe83ce3194cf702d484eb50226ae585cdb9d81b24",
+    "title": "Fantasy Races"
+  },
+  {
+    "dir": "mods",
+    "file": "extraorigins-1.21.1-r3.jar",
+    "download": "https://cdn.modrinth.com/data/XWEESDPe/versions/JLZ0Ymo7/extraorigins-1.21.1-r3.jar",
+    "sha512": "b2c21559751bbd266106b3665102bb5fdfa4861690150382bbefdffca7a9730074c3bc6d9b0854d26361ad8494e424ac9cedffdbe9dd5efcf30de9173acf3604",
+    "title": "Extra Origins"
+  },
+  {
+    "dir": "mods",
+    "file": "epic-knights-1.21.1-fabric-10.16.jar",
+    "download": "https://cdn.modrinth.com/data/L6jvzao4/versions/dLYqLDl7/epic-knights-1.21.1-fabric-10.16.jar",
+    "sha512": "1c37a91bc9e5682485147649e8712f35797b8d997e173c331dcbef30bf7ca882b52c73e1713094ba10e7a0aa1417dcd3cff270fa7bc38d4fe58f57dbf34ccd65",
+    "title": "Epic Knights: Shields Armor and Weapons"
+  },
+  {
+    "dir": "mods",
+    "file": "fantasy-weapons-1.0-1.21.1-fabric.jar",
+    "download": "https://cdn.modrinth.com/data/rsBLWxD0/versions/wsLIib9V/fantasy-weapons-1.0-1.21.1-fabric.jar",
+    "sha512": "1e5a5704069a6de25e6ef05230553a32f0f795821c19c9eb3ecc38660dc9214d9eabca1b503b5e1d785b93e050ee182cb2eaff072a10c699838613db61279230",
+    "title": "Fantasy Weapons (Medieval Series)"
+  },
+  {
+    "dir": "mods",
+    "file": "Jade-1.21.1-Fabric-15.10.6.jar",
+    "download": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
+    "sha512": "fbae1c796368a09c579dd780a1d510fa5ab73f0eca370ddbfe0a9e6ca162e1b806261577306a259773f309dc4938a839b2065c5eef98b2810855c241addf17f5",
+    "title": "Jade 🔍"
   },
   {
     "dir": "mods",
