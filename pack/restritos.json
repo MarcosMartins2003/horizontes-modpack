@@ -1,0 +1,261 @@
+[
+  {
+    "dir": "mods",
+    "file": "sodium-fabric-0.8.13+mc1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+    "sha512": "8614a374593698069a80ac74de8cd9c28f3928d16819a0e0d6320b538e823f7e54e8be06d5ea5a9c268beb0e02073209d1f831a02dede851588b972367680853",
+    "title": "Sodium"
+  },
+  {
+    "dir": "mods",
+    "file": "entityculling-fabric-1.12.2-mc1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/NNAgCjsB/versions/sbniofKw/entityculling-fabric-1.12.2-mc1.21.1.jar",
+    "sha512": "e88dea7a28acf99b4b7204a5858bf242449e2d614ccbc999a529cc3ba0b3e43c0d0774348ca92d3a1cbb528af8fa7b55f16410013966e02a9b56b82002a37179",
+    "title": "Entity Culling"
+  },
+  {
+    "dir": "mods",
+    "file": "lambdynamiclights-4.8.11+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar",
+    "sha512": "0286076e8b2922dfbe90cd4544a0d16e6d07d7249c732a37479ea4281e9cf96c86dd2e1ce5261489bd5553ceba33044bc550a04b9eb582645eb97f15c9c6a64c",
+    "title": "LambDynamicLights - Dynamic Lights"
+  },
+  {
+    "dir": "mods",
+    "file": "PresenceFootsteps-1.11.2+1.21.jar",
+    "download": "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar",
+    "sha512": "524e5fd9c063d3ee81baaf4dbe553982a906b9b315dffae4aa64332db22a1f2fa0bb13b339c74ac7c5ddf9a8453b6fdaa9e93abac3c8bc1a9a347405e382f1c5",
+    "title": "Presence Footsteps"
+  },
+  {
+    "dir": "mods",
+    "file": "skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/zV5r3pPn/versions/U5tvqtlF/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+    "sha512": "f7f6256b0d0636fac6d87ff7d06d0fa033348db23b4d1dd3b3671224ec90a28f51718226f993b44e9f02394f5b8f636199c47a0ccc9c4cdfb05fade1c1b8cbf6",
+    "title": "3D Skin Layers"
+  },
+  {
+    "dir": "mods",
+    "file": "notenoughanimations-fabric-1.12.7-mc1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/MPCX6s5C/versions/pPdRjl6T/notenoughanimations-fabric-1.12.7-mc1.21.1.jar",
+    "sha512": "6513fe427f09bfef992054880358b6100c5eed8aa5da545680f582b544257c97d8f8381d491eee6fb6fffaaf36ba29094c92e06bcf73afb23bbeb81d43e9e134",
+    "title": "Not Enough Animations"
+  },
+  {
+    "dir": "mods",
+    "file": "waveycapes-fabric-1.11.3-mc1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/kYuIpRLv/versions/NuT1fOdy/waveycapes-fabric-1.11.3-mc1.21.1.jar",
+    "sha512": "382a94187354248dc53214687aaccbe59bd098de2399ba701fdc4f5b46796da81c090e6d17738ffe9797aae6d3d457866351c21afe40db48182cf55f0a286e09",
+    "title": "Wavey Capes"
+  },
+  {
+    "dir": "mods",
+    "file": "Terralith_1.21.x_v2.6.2.jar",
+    "download": "https://cdn.modrinth.com/data/8oi3bsk5/versions/eWDLFabb/Terralith_1.21.x_v2.6.2.jar",
+    "sha512": "1dcd6d8576b5a664ca39aa530964c3439275c9ec1f83e4a43a35eb1eea125158f18d3a1d1b453db869f3f353555dfe69abc0460221c66f50613b5b30079ac54a",
+    "title": "Terralith"
+  },
+  {
+    "dir": "mods",
+    "file": "fzzy_config-0.7.7+1.21.jar",
+    "download": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar",
+    "sha512": "a194badb7c3ab2f3d3ddbf2b2b101ea086b9d3a494f686ad19ed55622acface8de6568d4077021d4fa3314acf2c9d11df0693e64f2a316307b5c6ae883234e50",
+    "title": "Fzzy Config"
+  },
+  {
+    "dir": "mods",
+    "file": "DungeonsArise-1.21.1-2.1.68-fabric-release.jar",
+    "download": "https://cdn.modrinth.com/data/8DfbfASn/versions/g8oglmT0/DungeonsArise-1.21.1-2.1.68-fabric-release.jar",
+    "sha512": "2485d748ea4595e8735421c0be7249cc8af693d7c091b69e96319f3129c0cce70dec61c037d6687ac0aea502958d1b2eaa2fbcdc982ef3341897b16c76259ac3",
+    "title": "When Dungeons Arise"
+  },
+  {
+    "dir": "mods",
+    "file": "dungeons-and-taverns-v4.4.4.jar",
+    "download": "https://cdn.modrinth.com/data/tpehi7ww/versions/EUlNXs9V/dungeons-and-taverns-v4.4.4.jar",
+    "sha512": "ceeaaa41bafeb23d54abb498a4291b1905a53b6b3d17d14d892e9fa0d81cd56275c5edfdc999910520547939a17c1884d4553543d5aaafcf2295fb818cadba01",
+    "title": "Dungeons and Taverns"
+  },
+  {
+    "dir": "mods",
+    "file": "[fabric]ctov-1.21.1-3.6.4.jar",
+    "download": "https://cdn.modrinth.com/data/fgmhI8kH/versions/hye0jOsQ/%5Bfabric%5Dctov-1.21.1-3.6.4.jar",
+    "sha512": "078e668b24f64b97881f7ec7916e17cab434cbf31a9f6d1b92fba398ccac9c20b2f2468091f3d3105cf5ee212b4a5de785eee6382eb92d2801c46f48d41b2a04",
+    "title": "ChoiceTheorem's Overhauled Village"
+  },
+  {
+    "dir": "mods",
+    "file": "Explorify v1.6.6.mod.jar",
+    "download": "https://cdn.modrinth.com/data/HSfsxuTo/versions/oyrAnNG8/Explorify%20v1.6.6.mod.jar",
+    "sha512": "d4368c83b493c6fcf9b489cd91b4d1e468d695d099d9df3845a6fcee07ef58dc35074557d0108627b98c9941b1e6a6c0bcdbbcd121e8915514a21b91e9d38530",
+    "title": "Explorify"
+  },
+  {
+    "dir": "mods",
+    "file": "Structory_26.2_v1.3.7.jar",
+    "download": "https://cdn.modrinth.com/data/aKCwCJlY/versions/TUbwu7eG/Structory_26.2_v1.3.7.jar",
+    "sha512": "4178a15f32f6ed3d59a7eb2222a8e3f539efd7b54d8ffb790cbf1dfe5c54c6ce6ec33220e148424109c6360c4c6f081b9fbebfe74745fe3c8f05619a06ccb9ec",
+    "title": "Structory"
+  },
+  {
+    "dir": "mods",
+    "file": "Philips-Ruins1.21.1-1.9-Fabric.jar",
+    "download": "https://cdn.modrinth.com/data/KdJhOYVV/versions/hWBO2GFM/Philips-Ruins1.21.1-1.9-Fabric.jar",
+    "sha512": "0c8817a7dc6a8eae588d433a39976d59e5af13c9cfcf2871efbf00a99343f27bb909e2ea116c799c74c2d4e05c95b21e3b4b95be80ab37441fae1b4fdf21ad01",
+    "title": "Philips Ruins"
+  },
+  {
+    "dir": "mods",
+    "file": "Incendium_1.21.x_v5.4.4.jar",
+    "download": "https://cdn.modrinth.com/data/ZVzW5oNS/versions/7mVvV9Th/Incendium_1.21.x_v5.4.4.jar",
+    "sha512": "ca897be9059ea691860715dac6c0ccd934720d7d42c8af45b95257e8f91a6c9470f506bfb9ef3c770e6a6c57e58885add2126150a35927848817433fd227ce0e",
+    "title": "Incendium Legacy"
+  },
+  {
+    "dir": "mods",
+    "file": "Nullscape_1.21.x_v1.2.14.jar",
+    "download": "https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar",
+    "sha512": "b35a9dfdc7180ca851aea378ee4687e18b3aae717c16870a7762afc67dc0c77598fb2c4a62cb12d6ed0eacf7c9166520e0a3e7dce20da09817065d27e62c8b44",
+    "title": "Nullscape"
+  },
+  {
+    "dir": "mods",
+    "file": "friendsandfoes-fabric-5.0.5+mc1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/POQ2i9zu/versions/2DnztKen/friendsandfoes-fabric-5.0.5%2Bmc1.21.1.jar",
+    "sha512": "ab9b1762e73db44e10b6dbda0bc8215b032fa4644aa89107eafc940010f9ed8ac1c1872cda0eb760ba319302348999d613b2f6adb18433f3fc30f8c580f5514b",
+    "title": "Friends&Foes (Fabric/Quilt)"
+  },
+  {
+    "dir": "mods",
+    "file": "naturalist-2.0.7-fabric-1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/F8BQNPWX/versions/VzAOvO8M/naturalist-2.0.7-fabric-1.21.1.jar",
+    "sha512": "ead3171f72f4291a242344cf3327ec8813ea020efe630889c0c9c331804a47542d1624c45ab072d9d467cad1542ab18a1cffc995efa793d4960444f410761392",
+    "title": "Naturalist"
+  },
+  {
+    "dir": "mods",
+    "file": "aquamirae-fabric-1.21.1-7.2.13.jar",
+    "download": "https://cdn.modrinth.com/data/k23mNPhZ/versions/DkxnNHlJ/aquamirae-fabric-1.21.1-7.2.13.jar",
+    "sha512": "7f0c5a881b511206c96580ab5fc4ce949a411a03f57b101f6d67f1c2930fc3feb1d866b3b8db344255649f84210ae155d91a96f7e51a7bc83705e8f0d91adbbc",
+    "title": "Aquamirae"
+  },
+  {
+    "dir": "mods",
+    "file": "fragmentum-5.4.0+1.21.1-fabric.jar",
+    "download": "https://cdn.modrinth.com/data/49C5QgTK/versions/xaaQmZf2/fragmentum-5.4.0%2B1.21.1-fabric.jar",
+    "sha512": "ebe30353ce5fb6d4d38281fa8680c018353093c136fdaf91bb4a554cf31eb34e1dee50d13769eed2f998c9abf5b1fa3f13362bf42d2ebd10fdfc8497bc8dbedb",
+    "title": "Fragmentum"
+  },
+  {
+    "dir": "mods",
+    "file": "wizards-fabric-3.1.3+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/NkGaQMDA/versions/YXyLQF2i/wizards-fabric-3.1.3%2B1.21.1.jar",
+    "sha512": "ce62927683444e85303298177be0e2d50cb8a73805658fa668de13bac858af77d4ed4171ea8f458c1b5e9605f6818e2099a846aaa63dcee7516d12a48f8cc7d1",
+    "title": "Wizards (RPG Series)"
+  },
+  {
+    "dir": "mods",
+    "file": "runes-fabric-1.3.2+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/lP9Yrr1E/versions/MUfjgRc2/runes-fabric-1.3.2%2B1.21.1.jar",
+    "sha512": "44e036f6766463c28ac114e28cf38df1e72b0b2ecbd62db90bd8fa3b493a0ee8272eefef79ad9ffeea69c2d81106d8e77255950ccfb19118d487ca6a49f43e4d",
+    "title": "Runes"
+  },
+  {
+    "dir": "mods",
+    "file": "paladins-fabric-3.1.3+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/FxXkHaLe/versions/oxt4RIOL/paladins-fabric-3.1.3%2B1.21.1.jar",
+    "sha512": "a7940421a7acf674e1179ff0d298708a369579f46435ee1d2cf032bc11f0f60897a62c0d3c3a602b914123df6fb3f494566aab79252ea9dc6ade99837f604b69",
+    "title": "Paladins & Priests (RPG Series)"
+  },
+  {
+    "dir": "mods",
+    "file": "rogues-fabric-3.1.3+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/3MKqoGuP/versions/u72fV2Ep/rogues-fabric-3.1.3%2B1.21.1.jar",
+    "sha512": "1eeaed7dd4131f61d4a80526301618dfcadbb85e3cce6e1182a2523a64b9a5f3169be6874e318ca200fdcb7b59a264c9f08bebd480b2f3f650939d0b0bfd33ce",
+    "title": "Rogues & Warriors (RPG Series)"
+  },
+  {
+    "dir": "mods",
+    "file": "archers-fabric-3.1.3+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/QgooUXAJ/versions/PADcptb0/archers-fabric-3.1.3%2B1.21.1.jar",
+    "sha512": "f0c117c9b2e1518467288ad9bb8cfbc461af9cffe7cdfbe95f19cc0e20b94fb24139355eb5342408d68a6ad3a3e15bfdd1dc02259b6bece3ead6c0440f3f63ab",
+    "title": "Archers (RPG Series)"
+  },
+  {
+    "dir": "mods",
+    "file": "jewelry-fabric-2.5.1+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/sNJAIjUm/versions/Ky8x38tl/jewelry-fabric-2.5.1%2B1.21.1.jar",
+    "sha512": "1df3ecc806330af7ce125e10e324f603be61681a2c70c845a2e26b9d3e30472650d1e0fd60cf6267c255766b3d6412487d7e6064c0059a43b5304ef70bcdebcd",
+    "title": "Jewelry (RPG Series)"
+  },
+  {
+    "dir": "mods",
+    "file": "bettercombat-fabric-2.4.0+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/5sy6g3kz/versions/JJQpBecL/bettercombat-fabric-2.4.0%2B1.21.1.jar",
+    "sha512": "b6cad9d368a4b0647e0b9949106660f33446c3af41d3343b410d82e6288ec50d174f0773c6ac454638ebcb131fbb33ec4372d76a493435a70cb74a3b978bb311",
+    "title": "Better Combat"
+  },
+  {
+    "dir": "mods",
+    "file": "simplyswords-fabric-1.70.2-1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/3uFjo0ii/simplyswords-fabric-1.70.2-1.21.1.jar",
+    "sha512": "96159716b66e3f0f4bd38fd4f1796a66daff95d44ccb68ddaf0aaa7178a8ee445866c7355779b84b706a6eab1989b2a453374280c4b1f762759ca8fc8f2ff445",
+    "title": "Simply Swords"
+  },
+  {
+    "dir": "mods",
+    "file": "SimplyTooltips-fabric-0.1.5.jar",
+    "download": "https://cdn.modrinth.com/data/6avVoBVB/versions/JNwqmYnu/SimplyTooltips-fabric-0.1.5.jar",
+    "sha512": "7784a2a39f0dd23c7a50761ae924bd64c4aedeed714af938f6beea46ada54966d89fb382b8ba379bb0e8672ec288b1e05bfc4c097f93cf34d6d6d05e8b877234",
+    "title": "Simply Tooltips"
+  },
+  {
+    "dir": "mods",
+    "file": "waystones-fabric-1.21.1-21.1.47.jar",
+    "download": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Uv6FtJUQ/waystones-fabric-1.21.1-21.1.47.jar",
+    "sha512": "0ac346ad284a9416036d08a4dbd27b975ca0827c22fcbff31ef0c727e579ae9ea2aa7838717426830b4173e29c6115b2489d49c36d816ef514f8fb6b5530df17",
+    "title": "Waystones"
+  },
+  {
+    "dir": "mods",
+    "file": "balm-fabric-1.21.1-21.0.67.jar",
+    "download": "https://cdn.modrinth.com/data/MBAkmtvl/versions/HY6fKMHC/balm-fabric-1.21.1-21.0.67.jar",
+    "sha512": "186564af0d4e4d93dae479e5d86648e4adfd4bb46ba7fc5a3d11af38815220e4e558ad62073a7af1e4b63fd3f9636b9081db50a8eb80a1110a234eae0cbe2b63",
+    "title": "Balm"
+  },
+  {
+    "dir": "mods",
+    "file": "xaerominimap-fabric-1.21.1-26.6.0.jar",
+    "download": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
+    "sha512": "bad6dfbdfa4fa83c10155380e44e7c7a181c86144cbb377548a3df94e1fdadb88a27dbf18dca89bf8748a49a1c485a03b458e1f74a7881029763297106ed26b7",
+    "title": "Xaero's Minimap"
+  },
+  {
+    "dir": "mods",
+    "file": "xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+    "download": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+    "sha512": "7bdf96a45ab729ad5b8c56b1de421ab8c94006a65e62f21e45a4733a38a7a1655b8be03ef3bdfcdc52401c66894b9f4f80fc28b41d47a787a9fa45094629f5c7",
+    "title": "Xaero's World Map"
+  },
+  {
+    "dir": "mods",
+    "file": "lootr-fabric-1.21.1-1.11.38.127.jar",
+    "download": "https://cdn.modrinth.com/data/EltpO5cN/versions/nar56EsW/lootr-fabric-1.21.1-1.11.38.127.jar",
+    "sha512": "6a0d50423c76740b3da18853af743d697127cd38a83b98b363305aae0cf74a18fe9b61a68ffe25498232344fe2d1b325fd960396ae49135f59458ea1ec6efab1",
+    "title": "Lootr"
+  },
+  {
+    "dir": "shaderpacks",
+    "file": "ComplementaryUnbound_r5.10.zip",
+    "download": "https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip",
+    "sha512": "bccfca6b07ea4c75b3d7c8bfb875de54ecb3ce4416c960194974d887b65c2aebc9ebd2f6911356bdcb2b0f8740ce70adbf2fdf2e39698616c194104400f70e62",
+    "title": "Complementary Shaders - Unbound"
+  },
+  {
+    "dir": "resourcepacks",
+    "file": "FreshAnimations_v1.11.2_1.20+.zip",
+    "download": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+    "sha512": "e64c2fc73d2c61f6814d1223ac2a2bb1dda7ed55edb75efef23449475140a42ef2a490c4789f42e022eca96ffa6b50b63de70a2858fc7b257421b36aab5c10b3",
+    "title": "Fresh Animations"
+  }
+]
