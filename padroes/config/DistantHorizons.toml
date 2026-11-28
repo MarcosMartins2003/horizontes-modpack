@@ -1,13 +1,13 @@
 [client]
 	qualityPresetSetting = "CUSTOM"
-	threadPresetSetting = "AGGRESSIVE"
+	threadPresetSetting = "BALANCED"
 
 	[client.advanced]
 		[client.advanced.graphics]
 			[client.advanced.graphics.quality]
-				lodChunkRenderDistanceRadius = 384
-				horizontalQuality = "EXTREME"
-				verticalQuality = "EXTREME"
+				lodChunkRenderDistanceRadius = 256
+				horizontalQuality = "HIGH"
+				verticalQuality = "HIGH"
 
 [common]
 	[common.worldGenerator]
