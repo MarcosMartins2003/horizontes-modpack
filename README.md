@@ -110,7 +110,6 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [AttributeFix](https://modrinth.com/project/attributefix) | 21.1.3 | LGPL-2.1-only |
 | [Bookshelf](https://modrinth.com/project/bookshelf-lib) | 21.1.81 | LGPL-2.1-only |
 | [Prickle](https://modrinth.com/project/prickle) | 21.1.11 | LGPL-2.1-only |
-| [MedievalWeapons](https://modrinth.com/project/medievalweapons) | 1.7.1+1.21.1 | MIT |
 | [DragonLoot](https://modrinth.com/project/dragonloot) | 1.1.10+1.21.1 | GPL-3.0-only |
 | [Paradise Lost](https://modrinth.com/project/paradise-lost) | 2.5.0-beta-fabric+1.21.1 | MIT |
 | [Enhanced Celestials](https://modrinth.com/project/enhanced-celestials) | 6.0.2.6-fabric | LGPL-3.0-only |

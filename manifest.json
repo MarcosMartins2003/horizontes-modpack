@@ -1608,18 +1608,6 @@
     "noZip": true
   },
   {
-    "slug": "medievalweapons",
-    "title": "MedievalWeapons",
-    "license": "MIT",
-    "version": "1.7.1+1.21.1",
-    "dir": "mods",
-    "file": "medievalweapons-1.7.1.jar",
-    "download": "https://cdn.modrinth.com/data/C37HUu02/versions/RaOJ9cFf/medievalweapons-1.7.1.jar",
-    "sha512": "7b1acae3f13796dc9f46522d06619850998c38ec809a877ac2e5aa6f5b1c4efec27c355096e4b75686ed7798cd49c470a74cdfb68017434bc1a387157580cc2a",
-    "page": "https://modrinth.com/project/medievalweapons",
-    "noZip": false
-  },
-  {
     "slug": "fantasy_weapons",
     "title": "Fantasy Weapons (Medieval Series)",
     "license": "LicenseRef-All-Rights-Reserved",

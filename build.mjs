@@ -19,7 +19,7 @@ const mods = [
   // RPG e magia
   'spell-engine','skills','skill-tree','default-skill-trees','bard-more-rpg-classes','tiered','wizards','paladins-and-priests','rogues-and-warriors','archers','jewelry','better-combat','combat-roll','simply-swords','artifacts','immersive-armors','mythic-charms','trickster','mythic-upgrades',
   // raças e armas
-  'origins','fantasy-races','extra-origins','mariums-soulslike-weaponry','epic-knights-shields-armor-and-weapons','medievalweapons','fantasy_weapons','dragonloot',
+  'origins','fantasy-races','extra-origins','mariums-soulslike-weaponry','epic-knights-shields-armor-and-weapons','fantasy_weapons','dragonloot',
   // mundo
   'paradise-lost','enhanced-celestials',
   // exploração
