@@ -1,20 +1,17 @@
 # Horizontes
 
-Modpack de aventura, magia e visual para o Technic Launcher. Fabric 1.21.1 com Distant Horizons, Iris, estruturas épicas, chefes, classes de RPG e magia (Spell Engine, Trickster).
+Modpack pessoal de aventura, magia e visual para o Technic Launcher. Fabric 1.21.1 com Distant Horizons, Iris, estruturas épicas, chefes, classes de RPG, magia (Spell Engine, Trickster) e mods de imersão.
 
 ## Shaders
 
-- **Rethinking Voxels** de gri573, baseado no Complementary Reimagined da Complementary Development. Vem no pack e é redistribuído sob o Complementary Agreement 1.3 (seção 1.2), sem alterações. Problemas causados pela inclusão são responsabilidade do autor do modpack.
-- **Complementary Unbound** da Complementary Development (EminGT) com **Euphoria Patches**. *Não* vem no zip: o instalador baixa do Modrinth.
+- **Rethinking Voxels** de gri573, baseado no Complementary Reimagined da Complementary Development. Vem no pack e é redistribuído sem alterações sob o Complementary Agreement 1.3 (seção 1.2). Problemas causados pela inclusão são responsabilidade do autor do modpack.
+- **Complementary Unbound** da Complementary Development (EminGT) com **Euphoria Patches**. *Não* vem no zip.
 
-## Como instalar
+## Como funciona
 
-1. No Technic Launcher, adicione o pack pelo link `https://api.technicpack.net/modpack/horizontes` e instale.
-2. Feche o jogo e abra a pasta do pack (engrenagem → abrir pasta).
-3. Dê dois cliques em **INSTALAR-RESTRITOS.cmd**. Ele baixa do Modrinth, com hash conferido, os mods e shaders cuja licença não permite redistribuição.
-4. Repita o passo 3 depois de cada atualização do pack.
+O zip público tem só arquivos de licença aberta. Os restritos (pasta `local/`, fora do git) e as configurações iniciais (`padroes/`) vão direto para a pasta do pack com `sincronizar-local.ps1`. Para outra máquina, existe o `INSTALAR-RESTRITOS.cmd` dentro do pack, que baixa os restritos do Modrinth.
 
-Recomendado: 10 GB de RAM nas opções do Technic.
+Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` sobre os mods.
 
 ## Incluídos no zip (licenças abertas)
 
@@ -107,9 +104,31 @@ Recomendado: 10 GB de RAM nas opções do Technic.
 | [CorgiLib](https://modrinth.com/project/corgilib) | 1.21.1-5.0.0.10-Fabric | LGPL-3.0-only |
 | [Data Anchor](https://modrinth.com/project/data-anchor) | 2.0.0.18-fabric | MPL-2.0 |
 | [Traveler's Backpack](https://modrinth.com/project/travelersbackpack) | 1.21.1-10.1.40 | LGPL-3.0-only |
+| [First-person Model](https://modrinth.com/project/first-person-model) | 2.7.3 | MIT |
+| [Camera Overhaul](https://modrinth.com/project/cameraoverhaul) | 2.1.2-fabric+mc.1.21-1.21.2 | GPL-3.0-or-later |
+| [Shoulder Surfing Reloaded](https://modrinth.com/project/shoulder-surfing-reloaded) | 1.21.1-5.3.1+fabric | MIT |
+| [Particular ✨](https://modrinth.com/project/particular) | 1.1.2+1.21 | LGPL-3.0-only |
+| [Wakes](https://modrinth.com/project/wakes) | 0.4.1+1.21.1 | GPL-3.0-only |
+| [ItemPhysic Lite](https://modrinth.com/project/itemphysic-lite) | 1.6.13 | LGPL-2.1-only |
+| [Animatica](https://modrinth.com/project/animatica) | 0.6.1+1.21 | LGPL-3.0-only |
+| [Better Animations Collection](https://modrinth.com/project/better-animations-collection) | v21.1.1-1.21.1-Fabric | MPL-2.0 |
+| [Smooth Swapping](https://modrinth.com/project/smooth-swapping) | 0.9.3.2-1.21.1 | LGPL-3.0-only |
+| [Visual Workbench](https://modrinth.com/project/visual-workbench) | 21.1.2 | MPL-2.0 |
+| [Animated Doors](https://modrinth.com/project/animated-doors) | 1.21+mod | MIT |
+| [Smooth Animated Doors](https://modrinth.com/project/smooth-doors) | 2.0.0 | MIT |
+| [Leaves Be Gone](https://modrinth.com/project/leaves-be-gone) | v21.1.1-1.21.1-Fabric | MPL-2.0 |
+| [Immersive Hotbar](https://modrinth.com/project/immersive-hotbar) | 1.3.0-1.21-1.21.1 | MIT |
+| [Blur+](https://modrinth.com/project/blur-plus) | 6.3.1+1.21.1-fabric | MIT |
+| [Detail Armor Bar](https://modrinth.com/project/detail-armor-bar) | 2.6.3+1.21.1-fabric | MIT |
+| [Status Effect Bars](https://modrinth.com/project/status-effect-bars) | 1.0.6 | LGPL-3.0-only |
+| [Exposure](https://modrinth.com/project/exposure) | 1.9.21 | MIT |
 | [Rethinking Voxels](https://modrinth.com/project/rethinking-voxels) | r0.1-beta9 | LicenseRef-Complementary-Agreement |
+| [3D Default](https://modrinth.com/project/3d-default) | 1.16.0 | GPL-3.0-only |
+| [Motschen's Better Leaves](https://modrinth.com/project/better-leaves) | 9.6 | MIT |
+| [Even Better Enchants](https://modrinth.com/project/even-better-enchants) | 2-1.21 | Apache-2.0 |
+| [CIT Resewn](https://modrinth.com/project/cit-resewn) | 1.2.2+1.21 | MIT |
 
-## Baixados pelo instalador (direto do Modrinth)
+## Fora do zip (licença restrita, baixados do Modrinth)
 
 | Projeto | Versão | Licença |
 |---|---|---|
@@ -148,7 +167,20 @@ Recomendado: 10 GB de RAM nas opções do Technic.
 | [Xaero's Minimap](https://modrinth.com/project/xaeros-minimap) | fabric-1.21.1-26.6.0 | LicenseRef-All-Rights-Reserved |
 | [Xaero's World Map](https://modrinth.com/project/xaeros-world-map) | fabric-1.21.1-1.47.0 | LicenseRef-All-Rights-Reserved |
 | [Lootr](https://modrinth.com/project/lootr) | 1.21.1-1.11.38.127 | LicenseRef-All-Rights-Reserved |
+| [Subtle Effects](https://modrinth.com/project/subtle-effects) | 1.15.3 | LicenseRef-All-Rights-Reserved |
+| [Physics Mod](https://modrinth.com/project/physicsmod) | 3.0.35 | LicenseRef-All-Rights-Reserved |
+| [LambdaBetterGrass](https://modrinth.com/project/lambdabettergrass) | 2.0.4+1.21.1 | LicenseRef-Lambda-License |
+| [Item Borders](https://modrinth.com/project/item-borders) | 1.2.5 | CC-BY-NC-ND-4.0 |
+| [Iceberg](https://modrinth.com/project/iceberg) | 1.3.2 | CC-BY-NC-ND-4.0 |
+| [Prism](https://modrinth.com/project/prism-lib) | 1.0.11 | CC-BY-NC-ND-4.0 |
 | [Complementary Shaders - Unbound](https://modrinth.com/project/complementary-unbound) | r5.10 | LicenseRef-Custom |
+| [(Bee's) Fancy Crops](https://modrinth.com/project/fancy-crops) | 1.3 | LicenseRef-All-Rights-Reserved |
+| [Better Lanterns](https://modrinth.com/project/better-lanterns) | 1.2+1.21 | LicenseRef-All-Rights-Reserved |
+| [3D Ladders](https://modrinth.com/project/3d-ladders) | 1.2+1.21 | LicenseRef-All-Rights-Reserved |
+| [Animated Items](https://modrinth.com/project/animated-items) | 1.6.3 | CC-BY-NC-4.0 |
+| [Visual: Armor Trims](https://modrinth.com/project/visual-armor-trims) | v2.1 | CC-BY-SA-4.0 |
+| [Low On Fire](https://modrinth.com/project/low-on-fire) | 26.3 | LicenseRef-All-Rights-Reserved |
+| [Enhanced Boss Bars](https://modrinth.com/project/enhanced-boss-bars) | 1.6 | LicenseRef-All-Rights-Reserved |
 | [Fresh Animations](https://modrinth.com/project/fresh-animations) | 1.11.2 | LicenseRef-See-Terms-of-Use-in-Description |
 
 Todos os direitos pertencem aos respectivos autores.

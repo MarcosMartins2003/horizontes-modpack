@@ -245,11 +245,102 @@
     "title": "Lootr"
   },
   {
+    "dir": "mods",
+    "file": "SubtleEffects-fabric-1.21.1-1.15.3.jar",
+    "download": "https://cdn.modrinth.com/data/4q8UOK1d/versions/MYSPMJrC/SubtleEffects-fabric-1.21.1-1.15.3.jar",
+    "sha512": "87698eafd9f3262978f6b3ea85d732c30881a7b549d77e948f0aa33464be1afb74b3e72eff6265f0a99edb7fb0093d1177a4e756c1550496313f72d7852cb255",
+    "title": "Subtle Effects"
+  },
+  {
+    "dir": "mods",
+    "file": "physics-mod-3.0.35-mc-1.21.1-fabric.jar",
+    "download": "https://cdn.modrinth.com/data/Xy8aRQKS/versions/iVnZdLtE/physics-mod-3.0.35-mc-1.21.1-fabric.jar",
+    "sha512": "7c2995bba4c098f5d9c76297087e81758b082c5a8c352a5905bba288af8b0400ca239132fb5c46afca8c3f9580e41fc9acf28de3ebd4ba2dd05868b8d347cceb",
+    "title": "Physics Mod"
+  },
+  {
+    "dir": "mods",
+    "file": "lambdabettergrass-2.0.4+1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/2Uev7LdA/versions/WdPLwaZg/lambdabettergrass-2.0.4%2B1.21.1.jar",
+    "sha512": "f4c001f463a9a04bc2b197638f53628c446c9f7061d7b23b2dd11931dc32b0368bdf1ab9263c5f24fbd03cf50f74614b3901cd45202162073c26cf2d000498d3",
+    "title": "LambdaBetterGrass"
+  },
+  {
+    "dir": "mods",
+    "file": "ItemBorders-1.21-fabric-1.2.5.jar",
+    "download": "https://cdn.modrinth.com/data/b1fMg6sH/versions/yZWXg0WM/ItemBorders-1.21-fabric-1.2.5.jar",
+    "sha512": "e34801c50c8bfb15987d2283524882f661cb30178e17d63ed941f363b240ba4dcf5bdccd1cc0e32b470803aadf670ef74bd4e3b1bf412bbdb32adbdc012213e9",
+    "title": "Item Borders"
+  },
+  {
+    "dir": "mods",
+    "file": "Iceberg-1.21.1-fabric-1.3.2.jar",
+    "download": "https://cdn.modrinth.com/data/5faXoLqX/versions/7ITFAyW8/Iceberg-1.21.1-fabric-1.3.2.jar",
+    "sha512": "d781cf25ac6a630477b7b8a016d9762655aff877f39a601ff6d7f44062534a47831ff0d58adcb94d776cbb1b9077993ff29b7a804714892e4e13da0278213684",
+    "title": "Iceberg"
+  },
+  {
+    "dir": "mods",
+    "file": "Prism-1.21.1-fabric-1.0.11.jar",
+    "download": "https://cdn.modrinth.com/data/1OE8wbN0/versions/obM5d9Uv/Prism-1.21.1-fabric-1.0.11.jar",
+    "sha512": "e6a3e6b272ea30e0a8f3b383c51651049e5df8a36a7c144fd9a3f2be089813ac7c21805495664f1faa7b456ac99b417cc65690fcf6c08860cd23cd7aba2f04c1",
+    "title": "Prism"
+  },
+  {
     "dir": "shaderpacks",
     "file": "ComplementaryUnbound_r5.10.zip",
     "download": "https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip",
     "sha512": "bccfca6b07ea4c75b3d7c8bfb875de54ecb3ce4416c960194974d887b65c2aebc9ebd2f6911356bdcb2b0f8740ce70adbf2fdf2e39698616c194104400f70e62",
     "title": "Complementary Shaders - Unbound"
+  },
+  {
+    "dir": "resourcepacks",
+    "file": "Fancy Crops v1.3.zip",
+    "download": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip",
+    "sha512": "ce8e34ce76f5368169722f9949edf372af5d9e1d3c262395006a5a1561ed7bae1259b9d69e4838914d637817f611283bfaf8be07c7b45b317fd2bdb22f32b7e3",
+    "title": "(Bee's) Fancy Crops"
+  },
+  {
+    "dir": "resourcepacks",
+    "file": "Better+Lanterns+v1.2(mc-1.21).zip",
+    "download": "https://cdn.modrinth.com/data/PGGrfcvL/versions/jRAsb6KQ/Better%2BLanterns%2Bv1.2%28mc-1.21%29.zip",
+    "sha512": "e2bbb4555928f418ec5953228fe0200ae62baffa7fc3a189cf3595843061ea76f61465d591ebdb07b05d9d2f281f6b64944f55e99343d8700f2c5f475f40f745",
+    "title": "Better Lanterns"
+  },
+  {
+    "dir": "resourcepacks",
+    "file": "§l3D§f+Ladders+v1.2(mc-1.21).zip",
+    "download": "https://cdn.modrinth.com/data/ti9eZ3CP/versions/44oYkyYv/%C2%A7l3D%C2%A7f%2BLadders%2Bv1.2%28mc-1.21%29.zip",
+    "sha512": "815c65d2bc3e0ad5683d88b897530c726867f6fd23feeac21b1bc15a92ef0b00eddebac579cf6d08b128e27fa8bda4fbc7063824046de29d0f7d29402905b63a",
+    "title": "3D Ladders"
+  },
+  {
+    "dir": "resourcepacks",
+    "file": "animated-items 1.21.x-26.3 - v1.6.3.zip",
+    "download": "https://cdn.modrinth.com/data/uBBepXuH/versions/OwMX7WV9/animated-items%201.21.x-26.3%20-%20v1.6.3.zip",
+    "sha512": "6fd0a227786e357a96a4d0d7098fa5bead7e562d0d44920d5193d21c64e8ebe90f4d902b11106d2e9ac040c6fb411c776d84129904754063355a1828f584d676",
+    "title": "Animated Items"
+  },
+  {
+    "dir": "resourcepacks",
+    "file": "visual_armor_trims_v2.1_1.21.X.zip",
+    "download": "https://cdn.modrinth.com/data/tPtjib62/versions/eDbF1DEW/visual_armor_trims_v2.1_1.21.X.zip",
+    "sha512": "dc929197e7d07dc2a47cf1a4dff47cb865a76353b9311ff936c02fabfb92397706b8703d1a6e6f5920177ea87d46229b0c41abe13bee3790e2b25c3dc4882c93",
+    "title": "Visual: Armor Trims"
+  },
+  {
+    "dir": "resourcepacks",
+    "file": "LowOnFire v26.2§8.zip",
+    "download": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip",
+    "sha512": "713a20a8171c8249c30d9eb72342162754c627c7a86dc0971cb555faf43c322c181fd5546e0c770fc9ae922161ee846a7af951267c1d9a8a75af466a17e19d5e",
+    "title": "Low On Fire"
+  },
+  {
+    "dir": "resourcepacks",
+    "file": "[1.6] Enhanced Boss Bars.zip",
+    "download": "https://cdn.modrinth.com/data/U5SedJ9S/versions/4dNK8b2b/%5B1.6%5D%20Enhanced%20Boss%20Bars.zip",
+    "sha512": "b1ba1ab0235b33eb650931c0e0534c552a6c720962f11972a00f7bbbbfdf3560c56e07e9f700e18f7531a4ce03a2f4266c5e62c6694ee9fd38cebb976fa5d919",
+    "title": "Enhanced Boss Bars"
   },
   {
     "dir": "resourcepacks",

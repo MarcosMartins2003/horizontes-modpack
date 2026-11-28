@@ -20,11 +20,14 @@ const mods = [
   'paradise-lost','enhanced-celestials',
   // exploração
   'waystones','xaeros-minimap','xaeros-world-map','travelersbackpack','lootr',
+  // imersão
+  'first-person-model','cameraoverhaul','shoulder-surfing-reloaded','particular','subtle-effects','wakes','physicsmod','itemphysic-lite','lambdabettergrass','animatica','better-animations-collection','smooth-swapping','visual-workbench','animated-doors','leaves-be-gone','immersive-hotbar','blur-plus','detail-armor-bar','status-effect-bars','item-borders','exposure',
 ];
 const groups = [
   ['mods', ['fabric'], mods],
   ['shaderpacks', ['iris'], ['complementary-unbound', 'rethinking-voxels']],
-  ['resourcepacks', ['minecraft'], ['fresh-animations']],
+  // Ordem = prioridade crescente no options.txt (o último vence).
+  ['resourcepacks', ['minecraft'], ['3d-default','better-leaves','fancy-crops','better-lanterns','3d-ladders','animated-items','even-better-enchants','visual-armor-trims','low-on-fire','enhanced-boss-bars','fresh-animations']],
 ];
 // Licenças que permitem redistribuir o arquivo sem alterações.
 const OPEN = /^(MIT|Apache-2\.0|(L|A)?GPL-[23]\.\d(-only|-or-later)?|MPL-2\.0|BSD-[23]-Clause|CC0-1\.0|Unlicense|Zlib|ISC)$/;
@@ -35,6 +38,9 @@ const seen = new Set(); const manifest = [];
 async function get(dir, loaders, id) {
   if (seen.has(id)) return;
   const p = await j(`https://api.modrinth.com/v2/project/${id}`); if (seen.has(p.id)) return; seen.add(id); seen.add(p.id);
+  // Dependências podem ser pacotes de textura ou shaders, não só mods.
+  if (p.project_type === 'resourcepack') { dir = 'resourcepacks'; loaders = ['minecraft']; }
+  else if (p.project_type === 'shader') { dir = 'shaderpacks'; loaders = ['iris']; }
   const vs = await j(`https://api.modrinth.com/v2/project/${p.id}/version?game_versions=${encodeURIComponent(JSON.stringify([MC]))}&loaders=${encodeURIComponent(JSON.stringify(loaders))}`);
   const v = vs.find(x => x.version_type === 'release') || vs[0]; if (!v) throw new Error('sem versão ' + id);
   const f = v.files.find(f => f.primary) || v.files[0];
