@@ -2,3 +2,4 @@
 *.jar
 !pack/shaderpacks/*.txt
 local/
+pack/padroes/

@@ -1,12 +1,17 @@
-# Horizontes - baixa do Modrinth os mods, shaders e texturas que nao podem ir dentro do zip.
-# Rode depois de instalar ou atualizar o pack no Technic (com o jogo fechado).
+# Horizontes - repoe os arquivos que nao podem ir no zip publico (licenca restrita) e as configuracoes iniciais.
+# Roda sozinho a cada "Jogar" pelo wrapper do Technic; tambem pode ser rodado a mao (INSTALAR-RESTRITOS.cmd).
+# Copia guardada fora da pasta do pack (o Technic reescreve a pasta de mods quando reinstala):
+#   %APPDATA%\.technic\horizontes-restritos
+# So baixa do Modrinth o que nao estiver nessa copia.
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 $root = $PSScriptRoot
+$cache = Join-Path $env:APPDATA '.technic\horizontes-restritos'
 $lista = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $root 'restritos.json') | ConvertFrom-Json
 $registro = Join-Path $root '.restritos-instalados.json'
 
 function Get-Sha512([string]$caminho) { (Get-FileHash -LiteralPath $caminho -Algorithm SHA512).Hash.ToLower() }
+function Test-Arquivo([string]$caminho, [string]$sha) { (Test-Path -LiteralPath $caminho) -and ((Get-Sha512 $caminho) -eq $sha) }
 
 # Remove versoes antigas instaladas por este script que sairam da lista.
 $novos = @{}
@@ -23,21 +28,35 @@ if (Test-Path -LiteralPath $registro) {
 $n = 0; $total = @($lista).Count
 foreach ($i in $lista) {
     $n++
-    $pasta = Join-Path $root $i.dir
-    if (-not (Test-Path -LiteralPath $pasta)) { New-Item -ItemType Directory -Force -Path $pasta | Out-Null }
-    $destino = Join-Path $pasta $i.file
-    if ((Test-Path -LiteralPath $destino) -and ((Get-Sha512 $destino) -eq $i.sha512)) {
-        Write-Host "[$n/$total] ok: $($i.title)"; continue
+    $destino = Join-Path (Join-Path $root $i.dir) $i.file
+    if (Test-Arquivo $destino $i.sha512) { continue }
+    $pastaCache = Join-Path $cache $i.dir
+    $guardado = Join-Path $pastaCache $i.file
+    if (-not (Test-Arquivo $guardado $i.sha512)) {
+        Write-Host "[$n/$total] baixando: $($i.title)"
+        New-Item -ItemType Directory -Force -Path $pastaCache | Out-Null
+        # Nome temporario sem caracteres especiais ([ ] sao curingas no PowerShell).
+        $tmp = Join-Path $pastaCache ("_baixando_" + $n + ".part")
+        Invoke-WebRequest -Uri $i.download -OutFile $tmp -UseBasicParsing -UserAgent 'horizontes-installer/1.0'
+        if ((Get-Sha512 $tmp) -ne $i.sha512) { Remove-Item -LiteralPath $tmp; throw "Arquivo corrompido: $($i.file). Rode de novo." }
+        Move-Item -Force -LiteralPath $tmp -Destination $guardado
     }
-    Write-Host "[$n/$total] baixando: $($i.title)"
-    # Nome temporario sem caracteres especiais ([ ] sao curingas no PowerShell).
-    $tmp = Join-Path $pasta ("_baixando_" + $n + ".part")
-    Invoke-WebRequest -Uri $i.download -OutFile $tmp -UseBasicParsing -UserAgent 'horizontes-installer/1.0'
-    if ((Get-Sha512 $tmp) -ne $i.sha512) {
-        Remove-Item -LiteralPath $tmp; throw "Arquivo corrompido: $($i.file). Rode de novo."
-    }
-    Move-Item -Force -LiteralPath $tmp -Destination $destino
+    New-Item -ItemType Directory -Force -Path (Join-Path $root $i.dir) | Out-Null
+    Copy-Item -Force -LiteralPath $guardado -Destination $destino
+    Write-Host "[$n/$total] reposto: $($i.title)"
 }
 ConvertTo-Json @($lista | ForEach-Object { "$($_.dir)/$($_.file)" }) | Set-Content -Encoding UTF8 -LiteralPath $registro
-Write-Host ""
-Write-Host "Pronto! $total arquivos conferidos. Pode abrir o Horizontes no Technic."
+
+# Configuracoes iniciais: so copia o que nao existe (nao apaga ajustes do jogador).
+$padroes = Join-Path $root 'padroes'
+if (Test-Path -LiteralPath $padroes) {
+    Get-ChildItem -LiteralPath $padroes -Recurse -File | ForEach-Object {
+        $alvo = Join-Path $root $_.FullName.Substring($padroes.Length + 1)
+        if (-not (Test-Path -LiteralPath $alvo)) {
+            New-Item -ItemType Directory -Force -Path (Split-Path $alvo) | Out-Null
+            Copy-Item -LiteralPath $_.FullName -Destination $alvo
+            Write-Host "configuracao inicial: $($_.Name)"
+        }
+    }
+}
+Write-Host "Pronto: $total arquivos restritos conferidos."

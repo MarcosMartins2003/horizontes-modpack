@@ -148,6 +148,34 @@
   },
   {
     "dir": "mods",
+    "file": "crittersandcompanions-fabric-1.21.1-2.7.0.jar",
+    "download": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/p19ZPlZD/crittersandcompanions-fabric-1.21.1-2.7.0.jar",
+    "sha512": "27f155e348efe985cd0872ed34d8cd45cb78b2d61e2454b657b1f2e4a525b3a3bc324413064d7b3f55bdab7d6a2f5b6ca22b7af979c306d73b18d4c4c1149182",
+    "title": "Critters and Companions"
+  },
+  {
+    "dir": "mods",
+    "file": "Ecologics-Fabric-1.21.1-2.3.12.jar",
+    "download": "https://cdn.modrinth.com/data/NCKpPR0Z/versions/SeBj4pb2/Ecologics-Fabric-1.21.1-2.3.12.jar",
+    "sha512": "9002132af45a62b4124070ebbf069e0b9edf07358330a5a5c71af88e61729aa86325ec55317dcd36e2658afa5623cc6b53bd234839c124252b7c1850f42e1ee6",
+    "title": "Ecologics"
+  },
+  {
+    "dir": "mods",
+    "file": "WilderWild-4.2.1-mc1.21.1.jar",
+    "download": "https://cdn.modrinth.com/data/AtHRJSUW/versions/LGumUR4U/WilderWild-4.2.1-mc1.21.1.jar",
+    "sha512": "14fff8800f61b9c177d97b4b0143e79f5479082cf7cff956b6f27eed5c1bd1e0345685d17943eac5ff793996f64cdfd9e929e68508da0b66d83924a47e34d8e2",
+    "title": "Wilder Wild"
+  },
+  {
+    "dir": "mods",
+    "file": "mobs_of_mythology-fabric-1.21.1-3.1.0.jar",
+    "download": "https://cdn.modrinth.com/data/avrKhvsK/versions/7VuEfcwJ/mobs_of_mythology-fabric-1.21.1-3.1.0.jar",
+    "sha512": "e7ab0a74e2b8a66434d1104445f92884e50339d54b00e9eb94d2da773ebaef4df62f5b0cc23b4b2d62cd735790d3ffc657184c31c085272ec8148978cca79a02",
+    "title": "Mobs of Mythology"
+  },
+  {
+    "dir": "mods",
     "file": "wizards-fabric-3.1.3+1.21.1.jar",
     "download": "https://cdn.modrinth.com/data/NkGaQMDA/versions/YXyLQF2i/wizards-fabric-3.1.3%2B1.21.1.jar",
     "sha512": "ce62927683444e85303298177be0e2d50cb8a73805658fa668de13bac858af77d4ed4171ea8f458c1b5e9605f6818e2099a846aaa63dcee7516d12a48f8cc7d1",

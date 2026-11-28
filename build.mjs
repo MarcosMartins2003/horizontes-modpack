@@ -14,6 +14,8 @@ const mods = [
   'yungs-api','yungs-better-dungeons','yungs-better-mineshafts','yungs-better-strongholds','yungs-better-ocean-monuments','yungs-better-desert-temples','yungs-better-jungle-temples','yungs-better-witch-huts','yungs-better-nether-fortresses','yungs-better-end-island','yungs-bridges','yungs-extras','when-dungeons-arise','dungeons-and-taverns','ct-overhaul-village','moogs-voyager-structures','repurposed-structures-fabric','explorify','structory','philips-ruins','incendium','nullscape','eternal-starlight',
   // criaturas e chefes
   'bosses-of-mass-destruction','mutant-monsters','friends-and-foes','illager-invasion','the-graveyard-fabric','naturalist','aquamirae',
+  // animais (Alex's Mobs não existe para Fabric 1.21.1; estes cobrem a variedade)
+  'critters-and-companions','ecologics','wilder-wild','mobs-of-mythology',
   // RPG e magia
   'spell-engine','wizards','paladins-and-priests','rogues-and-warriors','archers','jewelry','better-combat','combat-roll','simply-swords','artifacts','immersive-armors','spellblades-and-such','mythic-charms','trickster','mythic-upgrades',
   // mundo
@@ -34,6 +36,7 @@ const OPEN = /^(MIT|Apache-2\.0|(L|A)?GPL-[23]\.\d(-only|-or-later)?|MPL-2\.0|BS
 // Licença própria que permite redistribuir dentro de modpack (com crédito): Complementary Agreement 1.3, seção 1.2.
 const PERMITIDO = new Set(['rethinking-voxels']);
 
+const MAIS_NOVA = new Set(['owo-lib']);
 const seen = new Set(); const manifest = [];
 async function get(dir, loaders, id) {
   if (seen.has(id)) return;
@@ -42,7 +45,8 @@ async function get(dir, loaders, id) {
   if (p.project_type === 'resourcepack') { dir = 'resourcepacks'; loaders = ['minecraft']; }
   else if (p.project_type === 'shader') { dir = 'shaderpacks'; loaders = ['iris']; }
   const vs = await j(`https://api.modrinth.com/v2/project/${p.id}/version?game_versions=${encodeURIComponent(JSON.stringify([MC]))}&loaders=${encodeURIComponent(JSON.stringify(loaders))}`);
-  const v = vs.find(x => x.version_type === 'release') || vs[0]; if (!v) throw new Error('sem versão ' + id);
+  // Trickster e Feyflower exigem owo-lib 0.13 (só existe como alpha); os demais preferem a release estável.
+  const v = (MAIS_NOVA.has(p.slug) ? vs[0] : vs.find(x => x.version_type === 'release') || vs[0]); if (!v) throw new Error('sem versão ' + id);
   const f = v.files.find(f => f.primary) || v.files[0];
   const lic = p.license?.id || '';
   const aberto = OPEN.test(lic) || PERMITIDO.has(p.slug);

@@ -75,6 +75,10 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [Illager Invasion](https://modrinth.com/project/illager-invasion) | v21.1.6-1.21.1-Fabric | MIT |
 | [The Graveyard (Fabric/Neoforge)](https://modrinth.com/project/the-graveyard-fabric) | 4.0.1+mc1.21.1-fabric | GPL-3.0-only |
 | [VillagersTradingPlus](https://modrinth.com/project/villagerstradingplus) | 1.1.1+mc1.21.1-fabric | GPL-3.0-only |
+| [Architectury API](https://modrinth.com/project/architectury-api) | 13.0.12+fabric | LGPL-3.0-only |
+| [FrozenLib](https://modrinth.com/project/frozenlib) | 2.2.4-mc1.21.1 | GPL-3.0-only |
+| [AzureLib](https://modrinth.com/project/azurelib) | 3.2.9 | MIT |
+| [SmartBrainLib](https://modrinth.com/project/smartbrainlib) | 1.16.11 | MPL-2.0 |
 | [Spell Engine](https://modrinth.com/project/spell-engine) | 1.10.9+1.21.1-fabric | GPL-3.0-only |
 | [Trinkets](https://modrinth.com/project/trinkets) | 3.10.0 | MIT |
 | [Spell Power Attributes](https://modrinth.com/project/spell-power) | 1.6.0+1.21.1-fabric | LGPL-3.0-only |
@@ -84,16 +88,14 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [Bundle API](https://modrinth.com/project/bundle-api) | 1.1.0-fabric | MIT |
 | [Ranged Weapon API](https://modrinth.com/project/ranged-weapon-api) | 3.0.0+1.21.1-fabric | MIT |
 | [Combat Roll](https://modrinth.com/project/combat-roll) | 2.0.6+1.21.1-fabric | GPL-3.0-only |
-| [Architectury API](https://modrinth.com/project/architectury-api) | 13.0.12+fabric | LGPL-3.0-only |
 | [Artifacts](https://modrinth.com/project/artifacts) | 13.2.4 | MIT |
 | [Immersive Armors](https://modrinth.com/project/immersive-armors) | 1.7.7+1.21.1 | GPL-3.0-only |
 | [Spellblades and Such](https://modrinth.com/project/spellblades-and-such) | 2.1.0+1.21.1 | MIT |
 | [Extra RPG Attributes](https://modrinth.com/project/extra-rpg-attributes) | 1.3.2+1.21.1 | MIT |
-| [AzureLib](https://modrinth.com/project/azurelib) | 3.2.9 | MIT |
 | [Mythic Charms](https://modrinth.com/project/mythic-charms) | 2.2.1 | GPL-3.0-only |
 | [Default Components](https://modrinth.com/project/default-components) | 1.0.1+1.21 | GPL-3.0-only |
 | [Accessories](https://modrinth.com/project/accessories) | 1.1.0-beta.54+1.21.1 | MIT |
-| [oωo (owo-lib)](https://modrinth.com/project/owo-lib) | 0.12.15.4+1.21 | MIT |
+| [oωo (owo-lib)](https://modrinth.com/project/owo-lib) | 0.13.0-alpha.15.1+1.21 | MIT |
 | [Trickster](https://modrinth.com/project/trickster) | 2.0.0-beta.59 | MIT |
 | [Feyflower](https://modrinth.com/project/feyflower) | 1.0.0-alpha.18 | MIT |
 | [CICADA](https://modrinth.com/project/cicada) | 0.14.3+1.21-1.21.1 | MIT |
@@ -153,6 +155,10 @@ Para refazer o pack: `node build.mjs pack local`, depois `python check_deps.py` 
 | [Naturalist](https://modrinth.com/project/naturalist) | 2.0.7+1.21.1-fabric | LicenseRef-Custom |
 | [Aquamirae](https://modrinth.com/project/aquamirae) | 7.2.13 | LicenseRef-Obscuria-Modding-License |
 | [Fragmentum](https://modrinth.com/project/fragmentum) | 5.4.0 | LicenseRef-Obscuria-Ecosystem |
+| [Critters and Companions](https://modrinth.com/project/critters-and-companions) | 2.7.0 | LicenseRef-All-Rights-Reserved |
+| [Ecologics](https://modrinth.com/project/ecologics) | 2.3.12-Fabric | LicenseRef-Multiple |
+| [Wilder Wild](https://modrinth.com/project/wilder-wild) | 4.2.1-mc1.21.1 | LicenseRef-FrozenBlock-Modding-Oasis-License |
+| [Mobs of Mythology](https://modrinth.com/project/mobs-of-mythology) | 3.1.0 | LicenseRef-All-Rights-Reserved |
 | [Wizards (RPG Series)](https://modrinth.com/project/wizards) | 3.1.3+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
 | [Runes](https://modrinth.com/project/runes) | 1.3.2+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
 | [Paladins & Priests (RPG Series)](https://modrinth.com/project/paladins-and-priests) | 3.1.3+1.21.1-fabric | LicenseRef-All-Rights-Reserved |
